@@ -1,0 +1,6 @@
+{
+  "name": "AskNexa AI",
+  "description": "Turn your business knowledge into intelligent, source-cited AI customer support conversations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

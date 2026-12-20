@@ -1,0 +1,430 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Step 3: Knowledge Base — AskNexa AI Onboarding</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3efed85812ab49b4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-indigo': '#6366F1',
+        'brand-violet': '#8B5CF6',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#4648D4',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EEF2FF',
+        'light-on-primary-container': '#312E81',
+        'light-secondary': '#575992',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F3E8FF',
+        'light-on-secondary-container': '#4C1D95',
+        'light-tertiary': '#904900',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE4',
+        'light-on-tertiary-container': '#4F2500',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAFAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#FAFAFC',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F5F9',
+        'light-surface-container': '#EEF0F6',
+        'light-surface-container-high': '#E5E7F0',
+        'light-surface-container-highest': '#DCE0EC',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'light-inverse-surface': '#0F172A',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#C0C1FF',
+        'light-shadow': '#0F172A',
+        'light-scrim': '#0F172A',
+        'dark-primary': '#C0C1FF',
+        'dark-on-primary': '#1000A9',
+        'dark-primary-container': '#494BD6',
+        'dark-on-primary-container': '#EEF2FF',
+        'dark-secondary': '#C0C1FF',
+        'dark-on-secondary': '#292A60',
+        'dark-secondary-container': '#42447B',
+        'dark-on-secondary-container': '#E0E7FF',
+        'dark-tertiary': '#FFB783',
+        'dark-on-tertiary': '#4F2500',
+        'dark-tertiary-container': '#D97721',
+        'dark-on-tertiary-container': '#0F0400',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F172A',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0F172A',
+        'dark-surface-dim': '#0B1120',
+        'dark-surface-bright': '#1E293B',
+        'dark-surface-container-lowest': '#090E1A',
+        'dark-surface-container-low': '#161F33',
+        'dark-surface-container': '#1E293B',
+        'dark-surface-container-high': '#283548',
+        'dark-surface-container-highest': '#334155',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F8FAFC',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#4648D4',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Onboarding Top Bar -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant px-6 h-16 flex items-center justify-between gap-4 shrink-0">
+      <div class="flex items-center gap-3">
+        <a href="../landing-page/AskNexaLanding.html" class="flex items-center gap-2.5">
+          <svg class="w-8 h-8 shrink-0" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="36" height="36" rx="10" fill="url(#asknexa-grad)"></rect>
+            <path d="M10 10C10 8.89543 10.8954 8 12 8H24C25.1046 8 26 8.89543 26 10V21C26 22.1046 25.1046 23 24 23H16L11.5 27V23H12C10.8954 23 10 22.1046 10 21V10Z" fill="white" fill-opacity="0.18"></path>
+            <path d="M18 10.5L12.5 23.5H15.2L16.3 20.6H19.7L20.8 23.5H23.5L18 10.5ZM17.1 18.3L18 15.6L18.9 18.3H17.1Z" fill="white"></path>
+            <path d="M26.5 7.5L27.2 9.3L29 10L27.2 10.7L26.5 12.5L25.8 10.7L24 10L25.8 9.3L26.5 7.5Z" fill="#E0E7FF"></path>
+            <defs>
+              <linearGradient id="asknexa-grad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#4648D4"></stop>
+                <stop offset="1" stop-color="#8B5CF6"></stop>
+              </linearGradient>
+            </defs>
+          </svg>
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">AskNexa AI</span>
+        </a>
+        <span class="hidden sm:inline-block text-light-outline-variant">|</span>
+        <span class="hidden sm:inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[16px] text-success" aria-hidden="true">cloud_done</span>
+          <span>Draft saved automatically</span>
+        </span>
+      </div>
+
+      <div class="flex items-center gap-4">
+        <span class="hidden md:inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">schedule</span>
+          <span>Est. 3 mins remaining</span>
+        </span>
+        <a href="../landing-page/AskNexaLanding.html" class="px-3.5 py-1.5 rounded-DEFAULT border border-light-outline-variant font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">Save &amp; Exit</a>
+      </div>
+    </header>
+
+    <div class="flex-1 grid grid-cols-1 lg:grid-cols-12">
+      <!-- Left Step Sidebar -->
+      <aside class="lg:col-span-3 bg-light-surface-container-lowest border-b lg:border-b-0 lg:border-r border-light-outline-variant p-6 flex flex-col gap-6">
+        <div class="flex flex-col gap-2">
+          <div class="flex items-center justify-between font-label text-label-sm">
+            <span class="text-light-on-surface-variant">Onboarding Progress</span>
+            <span class="text-light-primary tabular-nums font-semibold">50%</span>
+          </div>
+          <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+            <div class="h-full bg-light-primary rounded-full" style="width: 50%;"></div>
+          </div>
+        </div>
+
+        <nav aria-label="Onboarding steps" class="flex flex-col gap-1.5">
+          <a href="../onboarding-step-1/OnboardingCompanyProfile.html" class="flex items-center gap-3 px-3 py-2.5 rounded-DEFAULT text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">
+            <span class="w-6 h-6 rounded-full bg-success-container text-success flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">check</span></span>
+            <span>Company profile</span>
+          </a>
+          <a href="../onboarding-step-2/OnboardingChatbotSetup.html" class="flex items-center gap-3 px-3 py-2.5 rounded-DEFAULT text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">
+            <span class="w-6 h-6 rounded-full bg-success-container text-success flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">check</span></span>
+            <span>Create AI chatbot</span>
+          </a>
+          <a href="OnboardingKnowledgeBase.html" class="flex items-center gap-3 px-3 py-2.5 rounded-DEFAULT bg-light-primary-container text-light-on-primary-container font-label text-label-lg">
+            <span class="w-6 h-6 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-sm shrink-0">3</span>
+            <span>Upload knowledge</span>
+          </a>
+          <a href="../onboarding-step-4/OnboardingAppearance.html" class="flex items-center gap-3 px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg">
+            <span class="w-6 h-6 rounded-full border border-light-outline-variant text-light-outline flex items-center justify-center font-label text-label-sm shrink-0">4</span>
+            <span>Customize appearance</span>
+          </a>
+          <a href="../onboarding-step-5/OnboardingTesting.html" class="flex items-center gap-3 px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg">
+            <span class="w-6 h-6 rounded-full border border-light-outline-variant text-light-outline flex items-center justify-center font-label text-label-sm shrink-0">5</span>
+            <span>Test AI chatbot</span>
+          </a>
+          <a href="../onboarding-step-6/OnboardingIntegration.html" class="flex items-center gap-3 px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg">
+            <span class="w-6 h-6 rounded-full border border-light-outline-variant text-light-outline flex items-center justify-center font-label text-label-sm shrink-0">6</span>
+            <span>Connect website</span>
+          </a>
+        </nav>
+
+        <div class="mt-auto p-4 rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-start gap-2.5">
+          <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">info</span>
+          <p class="font-body text-label-sm text-light-on-surface-variant">
+            AskNexa uses these documents to generate accurate, cited answers grounded in your business policies.
+          </p>
+        </div>
+      </aside>
+
+      <!-- Main Stage -->
+      <main class="lg:col-span-9 p-6 sm:p-10 lg:p-12">
+        <div class="max-w-4xl mx-auto flex flex-col gap-6">
+          <div>
+            <span class="font-label text-label-sm text-light-primary uppercase tracking-wider">Step 3 of 6</span>
+            <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface mt-1" data-design-text-token="headline-lg">
+              Teach your chatbot about your business.
+            </h1>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-2" data-design-text-token="body-md">
+              AskNexa reads your uploaded documents and FAQs so your assistant only gives relevant, accurate answers based on your company&#39;s real information.
+            </p>
+          </div>
+
+          <!-- Knowledge Source Options -->
+          <div class="grid grid-cols-2 sm:grid-cols-5 gap-3">
+            <button type="button" onclick="addSampleDoc(&#39;Shipping_Zones_2026.pdf&#39;, &#39;PDF&#39;, &#39;1.8 MB&#39;)" class="p-3.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary flex flex-col items-center gap-2 text-center transition-colors">
+              <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">picture_as_pdf</span>
+              <span class="font-label text-label-sm text-light-on-surface">Upload PDF</span>
+            </button>
+            <button type="button" onclick="addSampleDoc(&#39;Customs_Checklist.docx&#39;, &#39;DOCX&#39;, &#39;840 KB&#39;)" class="p-3.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary flex flex-col items-center gap-2 text-center transition-colors">
+              <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">article</span>
+              <span class="font-label text-label-sm text-light-on-surface">Upload DOCX</span>
+            </button>
+            <button type="button" onclick="addSampleDoc(&#39;Support_Hours.txt&#39;, &#39;TXT&#39;, &#39;42 KB&#39;)" class="p-3.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary flex flex-col items-center gap-2 text-center transition-colors">
+              <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">description</span>
+              <span class="font-label text-label-sm text-light-on-surface">Upload TXT</span>
+            </button>
+            <button type="button" onclick="addSampleDoc(&#39;Billing_FAQs.faq&#39;, &#39;FAQ&#39;, &#39;18 KB&#39;)" class="p-3.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary flex flex-col items-center gap-2 text-center transition-colors">
+              <span class="material-symbols-outlined text-[22px] text-brand-violet" aria-hidden="true">quiz</span>
+              <span class="font-label text-label-sm text-light-on-surface">Add FAQs</span>
+            </button>
+            <button type="button" onclick="addSampleDoc(&#39;Pasted_Policy_Notes.txt&#39;, &#39;Text&#39;, &#39;24 KB&#39;)" class="col-span-2 sm:col-span-1 p-3.5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary flex flex-col items-center gap-2 text-center transition-colors">
+              <span class="material-symbols-outlined text-[22px] text-brand-violet" aria-hidden="true">content_paste</span>
+              <span class="font-label text-label-sm text-light-on-surface">Paste Text</span>
+            </button>
+          </div>
+
+          <!-- Large Drag-and-Drop Area -->
+          <div class="border-2 border-dashed border-light-outline-variant rounded-lg bg-light-surface-container-lowest p-8 text-center flex flex-col items-center gap-3 hover:border-light-primary transition-colors">
+            <div class="w-12 h-12 rounded-full bg-light-primary-container text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[26px]" aria-hidden="true">cloud_upload</span>
+            </div>
+            <div>
+              <p class="font-headline text-title-md text-light-on-surface">Drag and drop your PDF, DOCX, or TXT files here</p>
+              <p class="font-body text-body-md text-light-on-surface-variant mt-1">Up to 25 MB per file · Encrypted and isolated to your workspace</p>
+            </div>
+            <label class="cursor-pointer mt-1 px-4 py-2 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-95">
+              <span>Browse Files</span>
+              <input type="file" multiple class="hidden" onchange="addSampleDoc(&#39;Uploaded_Product_Guide.pdf&#39;, &#39;PDF&#39;, &#39;1.4 MB&#39;)">
+            </label>
+          </div>
+
+          <!-- Overall Knowledge Processing Progress -->
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-[22px] text-success" aria-hidden="true">task_alt</span>
+              <div>
+                <p class="font-label text-label-lg text-light-on-surface">Knowledge processing: 2 of 4 sources ready</p>
+                <p class="font-body text-label-sm text-light-on-surface-variant">1 file is currently indexing and 1 failed file needs attention or removal.</p>
+              </div>
+            </div>
+            <div class="w-full sm:w-44 h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+              <div class="h-full bg-success rounded-full" style="width: 65%;"></div>
+            </div>
+          </div>
+
+          <!-- Uploaded Documents Table -->
+          <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto bg-light-surface-container-lowest border border-light-outline-variant rounded-lg shadow-sm">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <tr>
+                  <th scope="col" class="px-4 py-3 font-label text-label-sm text-light-on-surface-variant uppercase">File name</th>
+                  <th scope="col" class="px-4 py-3 font-label text-label-sm text-light-on-surface-variant uppercase">File type</th>
+                  <th scope="col" class="px-4 py-3 font-label text-label-sm text-light-on-surface-variant uppercase">File size</th>
+                  <th scope="col" class="px-4 py-3 font-label text-label-sm text-light-on-surface-variant uppercase">Upload progress</th>
+                  <th scope="col" class="px-4 py-3 font-label text-label-sm text-light-on-surface-variant uppercase">Processing status</th>
+                  <th scope="col" class="px-4 py-3 font-label text-label-sm text-light-on-surface-variant uppercase text-right">Action</th>
+                </tr>
+              </thead>
+              <tbody id="kb-table-body" class="divide-y divide-light-outline-variant">
+                <tr>
+                  <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface">Return_and_Warranty_Policy_2026.pdf</td>
+                  <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface-variant">PDF</td>
+                  <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface-variant tabular-nums">2.4 MB</td>
+                  <td class="px-4 py-3.5">
+                    <div class="w-24 h-1.5 rounded-full bg-light-surface-container-high"><div class="h-full bg-success rounded-full" style="width:100%"></div></div>
+                  </td>
+                  <td class="px-4 py-3.5">
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                      <span class="w-1.5 h-1.5 rounded-full bg-success"></span>Ready
+                    </span>
+                  </td>
+                  <td class="px-4 py-3.5 text-right">
+                    <button type="button" onclick="this.closest(&#39;tr&#39;).remove()" class="font-label text-label-sm text-light-outline hover:text-light-error">Remove</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface">Enterprise_SLA_Guide.docx</td>
+                  <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface-variant">DOCX</td>
+                  <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface-variant tabular-nums">1.1 MB</td>
+                  <td class="px-4 py-3.5">
+                    <div class="w-24 h-1.5 rounded-full bg-light-surface-container-high"><div class="h-full bg-light-primary rounded-full" style="width:72%"></div></div>
+                  </td>
+                  <td class="px-4 py-3.5">
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">
+                      <span class="w-1.5 h-1.5 rounded-full bg-light-primary"></span>Processing
+                    </span>
+                  </td>
+                  <td class="px-4 py-3.5 text-right">
+                    <button type="button" onclick="this.closest(&#39;tr&#39;).remove()" class="font-label text-label-sm text-light-outline hover:text-light-error">Remove</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface">Warehouse_Rate_Card.txt</td>
+                  <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface-variant">TXT</td>
+                  <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface-variant tabular-nums">640 KB</td>
+                  <td class="px-4 py-3.5">
+                    <div class="w-24 h-1.5 rounded-full bg-light-surface-container-high"><div class="h-full bg-brand-violet rounded-full" style="width:40%"></div></div>
+                  </td>
+                  <td class="px-4 py-3.5">
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                      <span class="w-1.5 h-1.5 rounded-full bg-brand-violet"></span>Uploading
+                    </span>
+                  </td>
+                  <td class="px-4 py-3.5 text-right">
+                    <button type="button" onclick="this.closest(&#39;tr&#39;).remove()" class="font-label text-label-sm text-light-outline hover:text-light-error">Remove</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface">Legacy_Scan_2019.pdf</td>
+                  <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface-variant">PDF</td>
+                  <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface-variant tabular-nums">14.2 MB</td>
+                  <td class="px-4 py-3.5">
+                    <div class="w-24 h-1.5 rounded-full bg-light-surface-container-high"><div class="h-full bg-light-error rounded-full" style="width:100%"></div></div>
+                  </td>
+                  <td class="px-4 py-3.5">
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm">
+                      <span class="w-1.5 h-1.5 rounded-full bg-light-error"></span>Failed
+                    </span>
+                  </td>
+                  <td class="px-4 py-3.5 text-right">
+                    <button type="button" onclick="this.closest(&#39;tr&#39;).remove()" class="font-label text-label-sm text-light-error hover:underline">Remove</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Footer Actions -->
+          <div class="pt-4 flex flex-col-reverse sm:flex-row sm:items-center justify-between gap-3">
+            <a href="../onboarding-step-2/OnboardingChatbotSetup.html" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-DEFAULT bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+              <span>Back</span>
+            </a>
+            <a href="../onboarding-step-4/OnboardingAppearance.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:opacity-95 whitespace-nowrap">
+              <span data-design-text-token="label-lg">Continue to Customization</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    function addSampleDoc(name, type, size) {
+      const tbody = document.getElementById('kb-table-body');
+      const tr = document.createElement('tr');
+      tr.innerHTML = `
+        <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface">${name}</td>
+        <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface-variant">${type}</td>
+        <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface-variant tabular-nums">${size}</td>
+        <td class="px-4 py-3.5"><div class="w-24 h-1.5 rounded-full bg-light-surface-container-high"><div class="h-full bg-success rounded-full" style="width:100%"></div></div></td>
+        <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-success"></span>Ready</span></td>
+        <td class="px-4 py-3.5 text-right"><button type="button" onclick="this.closest('tr').remove()" class="font-label text-label-sm text-light-outline hover:text-light-error">Remove</button></td>
+      `;
+      tbody.prepend(tr);
+    }
+  </script>
+
+
+</body></html>

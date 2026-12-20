@@ -1,0 +1,638 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AskNexa AI — Your knowledge. Intelligent conversations.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3efed85812ab49b4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-indigo': '#6366F1',
+        'brand-violet': '#8B5CF6',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#4648D4',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EEF2FF',
+        'light-on-primary-container': '#312E81',
+        'light-secondary': '#575992',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F3E8FF',
+        'light-on-secondary-container': '#4C1D95',
+        'light-tertiary': '#904900',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE4',
+        'light-on-tertiary-container': '#4F2500',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAFAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#FAFAFC',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F5F9',
+        'light-surface-container': '#EEF0F6',
+        'light-surface-container-high': '#E5E7F0',
+        'light-surface-container-highest': '#DCE0EC',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'light-inverse-surface': '#0F172A',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#C0C1FF',
+        'light-shadow': '#0F172A',
+        'light-scrim': '#0F172A',
+        'dark-primary': '#C0C1FF',
+        'dark-on-primary': '#1000A9',
+        'dark-primary-container': '#494BD6',
+        'dark-on-primary-container': '#EEF2FF',
+        'dark-secondary': '#C0C1FF',
+        'dark-on-secondary': '#292A60',
+        'dark-secondary-container': '#42447B',
+        'dark-on-secondary-container': '#E0E7FF',
+        'dark-tertiary': '#FFB783',
+        'dark-on-tertiary': '#4F2500',
+        'dark-tertiary-container': '#D97721',
+        'dark-on-tertiary-container': '#0F0400',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F172A',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0F172A',
+        'dark-surface-dim': '#0B1120',
+        'dark-surface-bright': '#1E293B',
+        'dark-surface-container-lowest': '#090E1A',
+        'dark-surface-container-low': '#161F33',
+        'dark-surface-container': '#1E293B',
+        'dark-surface-container-high': '#283548',
+        'dark-surface-container-highest': '#334155',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F8FAFC',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#4648D4',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between gap-6">
+        <a href="AskNexaLanding.html" class="flex items-center gap-2.5 shrink-0">
+          <svg class="w-8 h-8 shrink-0" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="36" height="36" rx="10" fill="url(#asknexa-grad)"></rect>
+            <path d="M10 10C10 8.89543 10.8954 8 12 8H24C25.1046 8 26 8.89543 26 10V21C26 22.1046 25.1046 23 24 23H16L11.5 27V23H12C10.8954 23 10 22.1046 10 21V10Z" fill="white" fill-opacity="0.18"></path>
+            <path d="M18 10.5L12.5 23.5H15.2L16.3 20.6H19.7L20.8 23.5H23.5L18 10.5ZM17.1 18.3L18 15.6L18.9 18.3H17.1Z" fill="white"></path>
+            <path d="M26.5 7.5L27.2 9.3L29 10L27.2 10.7L26.5 12.5L25.8 10.7L24 10L25.8 9.3L26.5 7.5Z" fill="#E0E7FF"></path>
+            <defs>
+              <linearGradient id="asknexa-grad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#4648D4"></stop>
+                <stop offset="1" stop-color="#8B5CF6"></stop>
+              </linearGradient>
+            </defs>
+          </svg>
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">AskNexa AI</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-7" aria-label="Main navigation">
+          <a href="#product" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Product</a>
+          <a href="#how-it-works" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">How It Works</a>
+          <a href="#features" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Features</a>
+          <a href="#pricing" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Pricing</a>
+        </nav>
+
+        <div class="flex items-center gap-1.5 sm:gap-3 shrink-0">
+          <a href="../auth-login/CompanyLogin.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface px-2 sm:px-3 py-1.5 sm:py-2 rounded-DEFAULT transition-colors duration-state-change">Login</a>
+          <a href="../auth-register/CompanyRegistration.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-1.5 px-2.5 sm:px-4 py-1.5 sm:py-2 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:opacity-95 transition-colors duration-state-change whitespace-nowrap">
+            <span data-design-text-token="label-lg">Get Started Free</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero Section -->
+      <section id="product" class="py-16 lg:py-20 border-b border-light-outline-variant bg-light-surface">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="max-w-3xl mx-auto text-center flex flex-col items-center gap-5 mb-14">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">
+              <span class="w-1.5 h-1.5 rounded-full bg-brand-indigo" aria-hidden="true"></span>
+              <span data-design-text-token="label-sm">Your knowledge. Intelligent conversations.</span>
+            </span>
+            <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+              Turn Your Business Knowledge Into Intelligent Conversations.
+            </h1>
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-2xl text-pretty" data-design-text-token="body-lg">
+              Create an AI chatbot trained on your company&#39;s knowledge and deploy it on your website in minutes. No coding required.
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
+              <a href="../auth-register/CompanyRegistration.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:opacity-95 transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Create Your AI Chatbot</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="#how-it-works" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-DEFAULT bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">play_circle</span>
+                <span data-design-text-token="label-lg">See How It Works</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive Chatbot Preview + Modern Dashboard Preview -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+            <!-- Left 7 cols: Modern Dashboard Preview -->
+            <div class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg shadow-sm overflow-hidden flex flex-col">
+              <div class="px-5 py-3.5 bg-light-surface-container-low border-b border-light-outline-variant flex items-center justify-between gap-4">
+                <div class="flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant" aria-hidden="true"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant" aria-hidden="true"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant" aria-hidden="true"></span>
+                  <span class="ml-2 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">AskNexa Workspace — Knowledge &amp; Readiness</span>
+                </div>
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                  <span class="w-1.5 h-1.5 rounded-full bg-success" aria-hidden="true"></span>
+                  <span data-design-text-token="label-sm">Assistant Live</span>
+                </span>
+              </div>
+              <div class="p-6 flex-1 flex flex-col gap-5">
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                  <div class="p-4 rounded-md bg-light-surface-container-low border border-light-outline-variant">
+                    <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Indexed Sources</p>
+                    <p class="font-headline text-headline-md text-light-on-surface mt-1 tabular-nums" data-design-text-token="headline-md">14 files</p>
+                  </div>
+                  <div class="p-4 rounded-md bg-light-surface-container-low border border-light-outline-variant">
+                    <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Knowledge Readiness</p>
+                    <p class="font-headline text-headline-md text-success mt-1 tabular-nums" data-design-text-token="headline-md">Ready</p>
+                  </div>
+                  <div class="p-4 rounded-md bg-light-surface-container-low border border-light-outline-variant">
+                    <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Source Citations</p>
+                    <p class="font-headline text-headline-md text-light-on-surface mt-1 tabular-nums" data-design-text-token="headline-md">Enabled</p>
+                  </div>
+                </div>
+
+                <div class="border border-light-outline-variant rounded-md overflow-hidden">
+                  <div class="px-4 py-2.5 bg-light-surface-container-low border-b border-light-outline-variant flex items-center justify-between">
+                    <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Trained Company Documents</span>
+                    <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Step 3 of 6</span>
+                  </div>
+                  <div class="divide-y divide-light-outline-variant">
+                    <div class="px-4 py-3 flex items-center justify-between gap-3">
+                      <div class="flex items-center gap-3 min-w-0">
+                        <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">description</span>
+                        <span class="font-body text-body-md text-light-on-surface truncate" data-design-text-token="body-md">Return_and_Warranty_Policy_2026.pdf</span>
+                      </div>
+                      <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm shrink-0">Ready</span>
+                    </div>
+                    <div class="px-4 py-3 flex items-center justify-between gap-3">
+                      <div class="flex items-center gap-3 min-w-0">
+                        <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">article</span>
+                        <span class="font-body text-body-md text-light-on-surface truncate" data-design-text-token="body-md">Enterprise_SLA_Guide.docx</span>
+                      </div>
+                      <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm shrink-0">Ready</span>
+                    </div>
+                    <div class="px-4 py-3 flex items-center justify-between gap-3">
+                      <div class="flex items-center gap-3 min-w-0">
+                        <span class="material-symbols-outlined text-[18px] text-brand-violet shrink-0" aria-hidden="true">quiz</span>
+                        <span class="font-body text-body-md text-light-on-surface truncate" data-design-text-token="body-md">Billing &amp; Invoice FAQs (12 pairs)</span>
+                      </div>
+                      <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm shrink-0">Indexed</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right 5 cols: Interactive Chatbot Preview -->
+            <div class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg shadow-sm overflow-hidden flex flex-col">
+              <div class="px-5 py-4 bg-light-primary text-light-on-primary flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <div class="w-9 h-9 rounded-full bg-light-surface-container-lowest/20 flex items-center justify-center">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">smart_toy</span>
+                  </div>
+                  <div>
+                    <p class="font-headline text-title-md" data-design-text-token="title-md">Nexa Support</p>
+                    <p class="font-label text-label-sm opacity-90" data-design-text-token="label-sm">Interactive preview · Try a question</p>
+                  </div>
+                </div>
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-light-surface-container-lowest/15 font-label text-label-sm">Online</span>
+              </div>
+
+              <div id="hero-chat-log" class="p-5 flex-1 flex flex-col gap-3.5 bg-light-surface overflow-y-auto min-h-[260px]">
+                <div class="self-start max-w-[88%] rounded-md rounded-tl-sm bg-light-surface-container-lowest border border-light-outline-variant p-3.5">
+                  <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+                    Hi there! Ask me anything about our shipping timelines, enterprise SLAs, or return policies.
+                  </p>
+                </div>
+              </div>
+
+              <div class="px-4 py-3 bg-light-surface-container-lowest border-t border-light-outline-variant flex flex-col gap-2.5">
+                <div class="flex flex-wrap gap-2">
+                  <button type="button" onclick="sendHeroSample(&#39;What is your enterprise SLA response time?&#39;)" class="px-2.5 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm hover:opacity-90 transition-opacity">
+                    Enterprise SLA response time?
+                  </button>
+                  <button type="button" onclick="sendHeroSample(&#39;How do returns work after 30 days?&#39;)" class="px-2.5 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm hover:opacity-90 transition-opacity">
+                    Returns after 30 days?
+                  </button>
+                </div>
+                <form onsubmit="handleHeroChat(event)" class="flex items-center gap-2">
+                  <input id="hero-chat-input" type="text" placeholder="Ask a question..." class="flex-1 px-3 py-2 rounded-DEFAULT bg-light-surface border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none">
+                  <button type="submit" aria-label="Send message" class="inline-flex items-center justify-center w-9 h-9 rounded-DEFAULT bg-light-primary text-light-on-primary hover:opacity-95 transition-opacity">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">send</span>
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How It Works (3 Steps) -->
+      <section id="how-it-works" class="py-16 lg:py-20 bg-light-surface-container-lowest border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="max-w-2xl mb-12">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              From company docs to live website assistant in three steps
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant mt-3" data-design-text-token="body-lg">
+              Our guided onboarding walks your team through setup, training, and deployment with zero technical configuration.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <article class="p-6 rounded-lg bg-light-surface border border-light-outline-variant flex flex-col gap-3 h-full">
+              <div class="w-10 h-10 rounded-DEFAULT bg-light-primary-container text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">upload_file</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">1. Upload Knowledge</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Drag and drop PDFs, DOCX guides, TXT files, pasted policies, or manual FAQs. AskNexa indexes them automatically.
+              </p>
+            </article>
+
+            <article class="p-6 rounded-lg bg-light-surface border border-light-outline-variant flex flex-col gap-3 h-full">
+              <div class="w-10 h-10 rounded-DEFAULT bg-light-secondary-container text-brand-violet flex items-center justify-center">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">palette</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">2. Customize Chatbot</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Set your assistant&#39;s tone, brand colors, logo, welcome greeting, and suggested questions with an instant live preview.
+              </p>
+            </article>
+
+            <article class="p-6 rounded-lg bg-light-surface border border-light-outline-variant flex flex-col gap-3 h-full">
+              <div class="w-10 h-10 rounded-DEFAULT bg-success-container text-success flex items-center justify-center">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">code</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">3. Connect Website</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Copy your tailored embed snippet for HTML, React, WordPress, or any CMS and publish your assistant immediately.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Grid -->
+      <section id="features" class="py-16 lg:py-20 bg-light-surface border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="max-w-2xl mb-12">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Built for accuracy, brand control, and enterprise trust
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 shadow-sm flex flex-col gap-3 h-full">
+              <span class="material-symbols-outlined text-[24px] text-light-primary" aria-hidden="true">psychology</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">AI-powered answers</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Understands natural multi-part customer questions and responds in your chosen tone and language.</p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 shadow-sm flex flex-col gap-3 h-full">
+              <span class="material-symbols-outlined text-[24px] text-light-primary" aria-hidden="true">menu_book</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Document training</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Train on PDF, DOCX, TXT, pasted text, and curated FAQs with real-time processing status tracking.</p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 shadow-sm flex flex-col gap-3 h-full">
+              <span class="material-symbols-outlined text-[24px] text-light-primary" aria-hidden="true">integration_instructions</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Website integration</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">One-click embed snippets tailored for HTML, React, WordPress, and custom web applications.</p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 shadow-sm flex flex-col gap-3 h-full">
+              <span class="material-symbols-outlined text-[24px] text-brand-violet" aria-hidden="true">verified</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Source references</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Every response cites the exact company document used, and clearly warns when information is missing.</p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 shadow-sm flex flex-col gap-3 h-full md:col-span-2 lg:col-span-2">
+              <span class="material-symbols-outlined text-[24px] text-success" aria-hidden="true">shield_lock</span>
+              <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Secure company data</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-2xl" data-design-text-token="body-md">Your uploaded knowledge base stays isolated to your workspace, encrypted in transit and at rest, and is never used to train external public models.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Website Integration Demonstration -->
+      <section class="py-16 lg:py-20 bg-light-surface-container-lowest border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-5 flex flex-col gap-4">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Deploy on any website with a single snippet
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant" data-design-text-token="body-lg">
+              Switch between HTML, React, and WordPress instructions during onboarding and paste your script once.
+            </p>
+            <div class="pt-2">
+              <a href="../auth-register/CompanyRegistration.html" class="inline-flex items-center gap-2 font-label text-label-lg text-light-primary hover:underline">
+                <span>Start guided setup</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+          <div class="lg:col-span-7 bg-dark-surface text-dark-on-surface rounded-lg border border-dark-outline-variant p-6 shadow-sm">
+            <div class="flex items-center justify-between border-b border-dark-outline-variant pb-3 mb-4">
+              <div class="flex items-center gap-2">
+                <button type="button" onclick="setDemoTab(&#39;html&#39;)" id="tab-html" class="px-3 py-1 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-sm">HTML</button>
+                <button type="button" onclick="setDemoTab(&#39;react&#39;)" id="tab-react" class="px-3 py-1 rounded-DEFAULT text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm">React</button>
+                <button type="button" onclick="setDemoTab(&#39;wp&#39;)" id="tab-wp" class="px-3 py-1 rounded-DEFAULT text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm">WordPress</button>
+              </div>
+              <span class="font-label text-label-sm text-dark-outline">No dependencies</span>
+            </div>
+            <pre id="demo-code" class="font-mono text-mono-sm text-dark-on-surface overflow-x-auto leading-relaxed"><code>&lt;!-- Paste before &lt;/body&gt; on your website --&gt;
+&lt;script
+  src=&#34;https://cdn.asknexa.ai/widget.js&#34;
+  data-workspace=&#34;northstar-logistics&#34;
+  data-theme=&#34;light&#34;
+  defer&gt;
+&lt;/script&gt;</code></pre>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing Anchor -->
+      <section id="pricing" class="py-16 lg:py-20 bg-light-surface border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="max-w-2xl mb-12">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Simple plans that scale with your support volume
+            </h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <article class="p-6 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col justify-between gap-6">
+              <div>
+                <h3 class="font-headline text-title-lg text-light-on-surface">Starter</h3>
+                <p class="font-headline text-headline-lg text-light-on-surface mt-2">$0 <span class="font-body text-body-md text-light-on-surface-variant">/ month</span></p>
+                <p class="font-body text-body-md text-light-on-surface-variant mt-2">Test the full onboarding wizard and deploy on one site.</p>
+              </div>
+              <a href="../auth-register/CompanyRegistration.html" class="w-full inline-flex items-center justify-center px-4 py-2.5 rounded-DEFAULT border border-light-outline-variant font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">Get Started Free</a>
+            </article>
+            <article class="p-6 rounded-lg bg-light-surface-container-lowest border-2 border-light-primary flex flex-col justify-between gap-6 shadow-sm">
+              <div>
+                <div class="flex items-center justify-between gap-2">
+                  <h3 class="font-headline text-title-lg text-light-on-surface">Growth</h3>
+                  <span class="px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">Most Popular</span>
+                </div>
+                <p class="font-headline text-headline-lg text-light-on-surface mt-2">$49 <span class="font-body text-body-md text-light-on-surface-variant">/ month</span></p>
+                <p class="font-body text-body-md text-light-on-surface-variant mt-2">Unlimited knowledge documents, custom branding, and source citations.</p>
+              </div>
+              <a href="../auth-register/CompanyRegistration.html" class="w-full inline-flex items-center justify-center px-4 py-2.5 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-95">Create Your AI Chatbot</a>
+            </article>
+            <article class="p-6 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col justify-between gap-6">
+              <div>
+                <h3 class="font-headline text-title-lg text-light-on-surface">Enterprise</h3>
+                <p class="font-headline text-headline-lg text-light-on-surface mt-2">Custom</p>
+                <p class="font-body text-body-md text-light-on-surface-variant mt-2">Dedicated workspace isolation, SSO, and multi-domain deployment.</p>
+              </div>
+              <a href="../auth-register/CompanyRegistration.html" class="w-full inline-flex items-center justify-center px-4 py-2.5 rounded-DEFAULT border border-light-outline-variant font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">Request Enterprise Trial</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section class="py-16 lg:py-20 bg-light-surface-container-lowest">
+        <div class="max-w-3xl mx-auto px-6">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface mb-8" data-design-text-token="headline-lg">Frequently asked questions</h2>
+          <div class="divide-y divide-light-outline-variant border-y border-light-outline-variant">
+            <details class="py-5 group" open>
+              <summary class="flex items-center justify-between cursor-pointer font-headline text-title-md text-light-on-surface list-none">
+                <span>Do I need coding or AI expertise to set up AskNexa AI?</span>
+                <span class="material-symbols-outlined text-[20px] text-light-outline" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="font-body text-body-md text-light-on-surface-variant mt-3">
+                No. Our 6-step onboarding wizard guides you through uploading documents, customizing your widget, testing answers, and copying a ready-to-use embed snippet.
+              </p>
+            </details>
+            <details class="py-5 group">
+              <summary class="flex items-center justify-between cursor-pointer font-headline text-title-md text-light-on-surface list-none">
+                <span>What happens if a customer asks something not in my documents?</span>
+                <span class="material-symbols-outlined text-[20px] text-light-outline" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="font-body text-body-md text-light-on-surface-variant mt-3">
+                AskNexa stays grounded in your uploaded knowledge base. When relevant information is missing, it avoids guessing and alerts your team so you can add the missing topic.
+              </p>
+            </details>
+            <details class="py-5 group">
+              <summary class="flex items-center justify-between cursor-pointer font-headline text-title-md text-light-on-surface list-none">
+                <span>Which document formats can I upload?</span>
+                <span class="material-symbols-outlined text-[20px] text-light-outline" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="font-body text-body-md text-light-on-surface-variant mt-3">
+                You can upload PDF, DOCX, and TXT files, paste raw text directly, or add structured FAQ question-and-answer pairs.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface border-t border-light-outline-variant py-12">
+      <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div class="flex flex-col gap-2">
+          <div class="flex items-center gap-2">
+            <span class="font-headline text-title-md text-light-on-surface">AskNexa AI</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant">Your knowledge. Intelligent conversations.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-6 font-label text-label-sm text-light-on-surface-variant">
+          <a href="#product" class="hover:text-light-on-surface">Product</a>
+          <a href="#how-it-works" class="hover:text-light-on-surface">How It Works</a>
+          <a href="#features" class="hover:text-light-on-surface">Features</a>
+          <a href="#pricing" class="hover:text-light-on-surface">Pricing</a>
+          <a href="../auth-login/CompanyLogin.html" class="hover:text-light-on-surface">Login</a>
+          <span>© 2026 AskNexa AI</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const heroAnswers = {
+      'What is your enterprise SLA response time?': {
+        text: 'Enterprise accounts include a 15-minute initial response SLA for critical incidents, available 24/7 via dedicated support channels.',
+        source: 'Enterprise_SLA_Guide.docx · Section 2.1'
+      },
+      'How do returns work after 30 days?': {
+        text: 'Standard returns are accepted within 30 days of delivery. After 30 days, hardware defects remain covered under the 12-month warranty replacement program.',
+        source: 'Return_and_Warranty_Policy_2026.pdf · Page 4'
+      }
+    };
+
+    function appendHeroMessage(sender, text, source) {
+      const log = document.getElementById('hero-chat-log');
+      const wrap = document.createElement('div');
+      wrap.className = sender === 'user'
+        ? 'self-end max-w-[85%] rounded-md rounded-tr-sm bg-light-primary text-light-on-primary p-3'
+        : 'self-start max-w-[88%] rounded-md rounded-tl-sm bg-light-surface-container-lowest border border-light-outline-variant p-3.5';
+      const p = document.createElement('p');
+      p.className = 'font-body text-body-md';
+      p.textContent = text;
+      wrap.appendChild(p);
+      if (source) {
+        const cite = document.createElement('div');
+        cite.className = 'mt-2 pt-2 border-t border-light-outline-variant flex items-center gap-1.5 font-label text-label-sm text-light-primary';
+        cite.innerHTML = '<span class="material-symbols-outlined text-[14px]" aria-hidden="true">description</span><span>Source: ' + source + '</span>';
+        wrap.appendChild(cite);
+      }
+      log.appendChild(wrap);
+      log.scrollTop = log.scrollHeight;
+    }
+
+    function sendHeroSample(q) {
+      appendHeroMessage('user', q);
+      const match = heroAnswers[q];
+      setTimeout(() => {
+        appendHeroMessage('bot', match.text, match.source);
+      }, 260);
+    }
+
+    function handleHeroChat(e) {
+      e.preventDefault();
+      const input = document.getElementById('hero-chat-input');
+      const q = input.value.trim();
+      if (!q) return;
+      input.value = '';
+      appendHeroMessage('user', q);
+      setTimeout(() => {
+        const match = heroAnswers[q];
+        if (match) {
+          appendHeroMessage('bot', match.text, match.source);
+        } else {
+          appendHeroMessage('bot', 'Based on your uploaded documentation, AskNexa retrieves verified passages and cites the exact source file for every answer.', 'AskNexa_Platform_Overview.pdf');
+        }
+      }, 300);
+    }
+
+    const demoSnippets = {
+      html: `<!-- Paste before </body> on your website -->\n<script\n  src="https://cdn.asknexa.ai/widget.js"\n  data-workspace="northstar-logistics"\n  data-theme="light"\n  defer>\n<\/script>`,
+      react: `// Install: npm install @asknexa/react-widget\nimport { AskNexaWidget } from '@asknexa/react-widget';\n\nexport function App() {\n  return <AskNexaWidget workspace="northstar-logistics" theme="light" />;\n}`,
+      wp: `// Add to your WordPress theme footer.php or AskNexa Plugin\nadd_action('wp_footer', function() {\n  echo '<script src="https://cdn.asknexa.ai/widget.js" data-workspace="northstar-logistics" defer><\\/script>';\n});`
+    };
+
+    function setDemoTab(tab) {
+      document.getElementById('demo-code').querySelector('code').textContent = demoSnippets[tab];
+      ['html', 'react', 'wp'].forEach(t => {
+        const btn = document.getElementById('tab-' + t);
+        if (t === tab) {
+          btn.className = 'px-3 py-1 rounded-DEFAULT bg-brand-indigo text-light-on-primary font-label text-label-sm';
+        } else {
+          btn.className = 'px-3 py-1 rounded-DEFAULT text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm';
+        }
+      });
+    }
+  </script>
+
+
+</body></html>

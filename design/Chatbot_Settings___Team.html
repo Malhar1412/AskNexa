@@ -1,0 +1,471 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chatbot Settings &amp; Team — AskNexa AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3efed85812ab49b4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-indigo': '#6366F1',
+        'brand-violet': '#8B5CF6',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#4648D4',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EEF2FF',
+        'light-on-primary-container': '#312E81',
+        'light-secondary': '#575992',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F3E8FF',
+        'light-on-secondary-container': '#4C1D95',
+        'light-tertiary': '#904900',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE4',
+        'light-on-tertiary-container': '#4F2500',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAFAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#FAFAFC',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F5F9',
+        'light-surface-container': '#EEF0F6',
+        'light-surface-container-high': '#E5E7F0',
+        'light-surface-container-highest': '#DCE0EC',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'light-inverse-surface': '#0F172A',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#C0C1FF',
+        'light-shadow': '#0F172A',
+        'light-scrim': '#0F172A',
+        'dark-primary': '#C0C1FF',
+        'dark-on-primary': '#1000A9',
+        'dark-primary-container': '#494BD6',
+        'dark-on-primary-container': '#EEF2FF',
+        'dark-secondary': '#C0C1FF',
+        'dark-on-secondary': '#292A60',
+        'dark-secondary-container': '#42447B',
+        'dark-on-secondary-container': '#E0E7FF',
+        'dark-tertiary': '#FFB783',
+        'dark-on-tertiary': '#4F2500',
+        'dark-tertiary-container': '#D97721',
+        'dark-on-tertiary-container': '#0F0400',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F172A',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0F172A',
+        'dark-surface-dim': '#0B1120',
+        'dark-surface-bright': '#1E293B',
+        'dark-surface-container-lowest': '#090E1A',
+        'dark-surface-container-low': '#161F33',
+        'dark-surface-container': '#1E293B',
+        'dark-surface-container-high': '#283548',
+        'dark-surface-container-highest': '#334155',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F8FAFC',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#4648D4',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Workspace Header (Shell Parity with AnalyticsDashboard) -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant px-4 sm:px-6 h-16 flex items-center justify-between gap-4 shrink-0">
+      <div class="flex items-center gap-3 min-w-0">
+        <button type="button" onclick="toggleMobileNav()" aria-label="Toggle navigation" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+        <a href="../landing-page/AskNexaLanding.html" class="flex items-center gap-2.5 shrink-0">
+          <svg class="w-8 h-8 shrink-0" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="36" height="36" rx="10" fill="url(#asknexa-grad)"></rect>
+            <path d="M10 10C10 8.89543 10.8954 8 12 8H24C25.1046 8 26 8.89543 26 10V21C26 22.1046 25.1046 23 24 23H16L11.5 27V23H12C10.8954 23 10 22.1046 10 21V10Z" fill="white" fill-opacity="0.18"></path>
+            <path d="M18 10.5L12.5 23.5H15.2L16.3 20.6H19.7L20.8 23.5H23.5L18 10.5ZM17.1 18.3L18 15.6L18.9 18.3H17.1Z" fill="white"></path>
+            <path d="M26.5 7.5L27.2 9.3L29 10L27.2 10.7L26.5 12.5L25.8 10.7L24 10L25.8 9.3L26.5 7.5Z" fill="#E0E7FF"></path>
+            <defs>
+              <linearGradient id="asknexa-grad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#4648D4"></stop>
+                <stop offset="1" stop-color="#8B5CF6"></stop>
+              </linearGradient>
+            </defs>
+          </svg>
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">AskNexa AI</span>
+        </a>
+        <span class="hidden sm:inline-block text-light-outline-variant">|</span>
+        <div class="hidden sm:inline-flex items-center gap-2 px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+          <span class="w-2 h-2 rounded-full bg-success shrink-0" aria-hidden="true"></span>
+          <span data-design-text-token="label-sm">Northstar Support · Live</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <a href="../onboarding-step-5/OnboardingTesting.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-DEFAULT bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">science</span>
+          <span class="hidden sm:inline" data-design-text-token="label-lg">Test Bot</span>
+        </a>
+        <div class="w-9 h-9 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center font-label text-label-lg shrink-0" title="Alex Rivera · Northstar Logistics">
+          <span data-design-text-token="label-lg">AR</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="flex-1 grid grid-cols-1 lg:grid-cols-12 relative">
+      <!-- Left App Sidebar -->
+      <aside id="dashboard-sidebar" class="hidden lg:flex lg:col-span-3 xl:col-span-2 bg-light-surface-container-lowest border-b lg:border-b-0 lg:border-r border-light-outline-variant p-5 flex-col gap-6">
+        <nav aria-label="Workspace navigation" class="flex flex-col gap-1">
+          <a href="../dashboard/AnalyticsDashboard.html" class="flex items-center gap-3 px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">analytics</span>
+            <span data-design-text-token="label-lg">Overview</span>
+          </a>
+          <a href="../dashboard/AnalyticsDashboard.html#conversations" class="flex items-center gap-3 px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">forum</span>
+            <span data-design-text-token="label-lg">Conversations</span>
+          </a>
+          <a href="../onboarding-step-3/OnboardingKnowledgeBase.html" class="flex items-center gap-3 px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
+            <span data-design-text-token="label-lg">Knowledge Base</span>
+          </a>
+          <a href="../onboarding-step-4/OnboardingAppearance.html" class="flex items-center gap-3 px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">palette</span>
+            <span data-design-text-token="label-lg">Appearance</span>
+          </a>
+          <a href="../onboarding-step-5/OnboardingTesting.html" class="flex items-center gap-3 px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">smart_toy</span>
+            <span data-design-text-token="label-lg">Playground</span>
+          </a>
+          <a href="../onboarding-step-6/OnboardingIntegration.html" class="flex items-center gap-3 px-3 py-2.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">code</span>
+            <span data-design-text-token="label-lg">Embed &amp; Connect</span>
+          </a>
+          <a href="ChatbotSettings.html" class="flex items-center gap-3 px-3 py-2.5 rounded-DEFAULT bg-light-primary-container text-light-on-primary-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-lg">Settings</span>
+          </a>
+        </nav>
+
+        <div class="mt-auto pt-4 border-t border-light-outline-variant flex flex-col gap-3">
+          <div class="p-3 rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-1">
+            <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Northstar Logistics</p>
+            <p class="font-body text-label-sm text-light-on-surface-variant truncate" data-design-text-token="label-sm">northstarlogistics.com</p>
+          </div>
+          <a href="../auth-login/CompanyLogin.html" class="flex items-center gap-2 px-3 py-2 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-sm">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">logout</span>
+            <span data-design-text-token="label-sm">Sign out</span>
+          </a>
+        </div>
+      </aside>
+
+      <!-- Main Settings Content -->
+      <main class="lg:col-span-9 xl:col-span-10 p-6 lg:p-8 flex flex-col gap-6 min-w-0 max-w-5xl">
+
+        <!-- Page Title & Save Action -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="flex flex-col gap-1">
+            <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Chatbot Settings &amp; Team
+            </h1>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Manage assistant behavior, authorized website domains, and workspace team access.
+            </p>
+          </div>
+          <button type="button" onclick="saveSettings(this)" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:opacity-95 transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">save</span>
+            <span data-design-text-token="label-lg">Save Changes</span>
+          </button>
+        </div>
+
+        <!-- Section 1: General Assistant Behavior -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 shadow-sm flex flex-col gap-5">
+          <div class="pb-4 border-b border-light-outline-variant">
+            <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Assistant Behavior</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Configure how Northstar Support responds and cites your company documents.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Chatbot display name</span>
+              <input type="text" value="Northstar Support" class="w-full px-3.5 py-2.5 rounded-DEFAULT bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none">
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Primary language</span>
+              <select class="w-full px-3.5 py-2.5 rounded-DEFAULT bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none">
+                <option selected>English (US)</option>
+                <option>English (UK)</option>
+                <option>German</option>
+                <option>French</option>
+                <option>Spanish</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Fallback message when no knowledge matches</span>
+            <textarea rows="2" class="w-full px-3.5 py-2.5 rounded-DEFAULT bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none">I couldn&#39;t find confirmed details on that in our documentation. Please email support@northstarlogistics.com and our team will assist you.</textarea>
+          </label>
+
+          <!-- Feature Toggles -->
+          <div class="pt-2 flex flex-col divide-y divide-light-outline-variant">
+            <label class="py-3.5 flex items-center justify-between gap-4 cursor-pointer">
+              <div>
+                <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Show source document citations</p>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Display links to the exact PDF or FAQ used to generate each answer.</p>
+              </div>
+              <input type="checkbox" checked class="w-5 h-5 rounded-sm text-light-primary border-light-outline-variant focus:ring-light-primary">
+            </label>
+
+            <label class="py-3.5 flex items-center justify-between gap-4 cursor-pointer">
+              <div>
+                <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Collect customer feedback</p>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Allow visitors to rate answers with thumbs up or thumbs down.</p>
+              </div>
+              <input type="checkbox" checked class="w-5 h-5 rounded-sm text-light-primary border-light-outline-variant focus:ring-light-primary">
+            </label>
+
+            <label class="pt-3.5 flex items-center justify-between gap-4 cursor-pointer">
+              <div>
+                <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Auto-sync updated knowledge files</p>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Automatically re-index the chatbot whenever new documents are uploaded.</p>
+              </div>
+              <input type="checkbox" checked class="w-5 h-5 rounded-sm text-light-primary border-light-outline-variant focus:ring-light-primary">
+            </label>
+          </div>
+        </section>
+
+        <!-- Section 2: Authorized Website Domains -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 shadow-sm flex flex-col gap-4">
+          <div class="pb-4 border-b border-light-outline-variant">
+            <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Authorized Domains</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Only websites on this list can load your AskNexa AI widget.</p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2.5" id="domain-list">
+            <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-DEFAULT bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface">
+              <span>northstarlogistics.com</span>
+              <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+            </span>
+            <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-DEFAULT bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface">
+              <span>portal.northstarlogistics.com</span>
+              <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+            </span>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
+            <input id="new-domain-input" type="text" placeholder="e.g., help.northstarlogistics.com" class="flex-1 px-3.5 py-2 rounded-DEFAULT bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface placeholder:text-light-outline font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none">
+            <button type="button" onclick="addDomain()" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-DEFAULT bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low shrink-0">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+              <span data-design-text-token="label-lg">Add Domain</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Section 3: Team Members & Roles -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 shadow-sm flex flex-col gap-4">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-light-outline-variant">
+            <div>
+              <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Team Members</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Invite teammates to manage knowledge sources and review transcripts.</p>
+            </div>
+            <button type="button" onclick="inviteMember(this)" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-DEFAULT bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low shrink-0">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">person_add</span>
+              <span data-design-text-token="label-lg">Invite Member</span>
+            </button>
+          </div>
+
+          <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto bg-light-surface-container-lowest border border-light-outline-variant rounded-lg">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <tr>
+                  <th scope="col" class="px-4 py-3 font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">Member</th>
+                  <th scope="col" class="px-4 py-3 font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">Role</th>
+                  <th scope="col" class="px-4 py-3 font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">Status</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant">
+                <tr>
+                  <td class="px-4 py-3.5">
+                    <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Alex Rivera</p>
+                    <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">alex@northstarlogistics.com</p>
+                  </td>
+                  <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface">Owner</td>
+                  <td class="px-4 py-3.5">
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Active</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px-4 py-3.5">
+                    <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Priya Nair</p>
+                    <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">priya@northstarlogistics.com</p>
+                  </td>
+                  <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface">Editor</td>
+                  <td class="px-4 py-3.5">
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Active</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px-4 py-3.5">
+                    <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Samir Patel</p>
+                    <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">samir@northstarlogistics.com</p>
+                  </td>
+                  <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface">Viewer</td>
+                  <td class="px-4 py-3.5">
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">Invited</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Section 4: Danger Zone (Isolated at bottom) -->
+        <section class="bg-light-surface-container-lowest border border-light-error/30 rounded-lg p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="flex flex-col gap-1">
+            <h2 class="font-headline text-title-lg text-light-error" data-design-text-token="title-lg">Pause or Remove Assistant</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Temporarily hide the widget on your website without losing your trained knowledge base.</p>
+          </div>
+          <button type="button" onclick="togglePause(this)" class="px-4 py-2.5 rounded-DEFAULT bg-light-error-container text-light-on-error-container font-label text-label-lg hover:opacity-90 shrink-0">
+            <span data-design-text-token="label-lg">Pause Chatbot</span>
+          </button>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    function toggleMobileNav() {
+      const aside = document.getElementById('dashboard-sidebar');
+      aside.classList.toggle('hidden');
+      aside.classList.toggle('flex');
+    }
+
+    function saveSettings(btn) {
+      const span = btn.querySelector('span:last-child');
+      span.textContent = 'Saved!';
+      setTimeout(() => { span.textContent = 'Save Changes'; }, 1800);
+    }
+
+    function addDomain() {
+      const input = document.getElementById('new-domain-input');
+      const val = input.value.trim();
+      if (!val) return;
+      const chip = document.createElement('span');
+      chip.className = 'inline-flex items-center gap-2 px-3 py-1.5 rounded-DEFAULT bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface';
+      chip.innerHTML = '<span></span><span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>';
+      chip.querySelector('span:first-child').textContent = val;
+      document.getElementById('domain-list').appendChild(chip);
+      input.value = '';
+    }
+
+    function inviteMember(btn) {
+      const span = btn.querySelector('span:last-child');
+      span.textContent = 'Invite Link Copied';
+      setTimeout(() => { span.textContent = 'Invite Member'; }, 1800);
+    }
+
+    function togglePause(btn) {
+      const span = btn.querySelector('span');
+      if (span.textContent === 'Pause Chatbot') {
+        span.textContent = 'Resume Chatbot';
+      } else {
+        span.textContent = 'Pause Chatbot';
+      }
+    }
+  </script>
+
+
+</body></html>
